@@ -13,12 +13,23 @@ while (numero <= 10) {
 //3. Chiedi un numero N all'utente. Stampa i numeri da 0 a N usando un ciclo for.
 
 //Chiedo all'utente di inserire un numero qualsiasi.
-let N = (prompt('Inserisci un numero'));
+/*let N = (prompt('Inserisci un numero'));
+
+//Adesso creo una condizione for per creare numeri dallo 0 fino al numero deciso dall'utente.
 for(i = 0; i <= N; i++) {
     console.log(i)
-}
+}*/
 
 //4. Chiedi un numero N all'utente. Stampa i numeri da 0 a N usando un ciclo while.
+
+//Chiedo all'utente di inserire un numero qualsiasi.
+let N = Number(prompt('Inserisci un numero qualsiasi'));
+i = 0;
+//Adesso creo una condizione do-while per creare numeri dallo 0 fino al numero deciso dall'utente.
+do {
+    console.log(i)
+    i++;
+} while(i <= N)
 
 //5. Stampa la tabellina del 5.
 
