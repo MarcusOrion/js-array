@@ -22,16 +22,27 @@ for(i = 0; i <= N; i++) {
 
 //4. Chiedi un numero N all'utente. Stampa i numeri da 0 a N usando un ciclo while.
 
-//Chiedo all'utente di inserire un numero qualsiasi.
-let N = Number(prompt('Inserisci un numero qualsiasi'));
+//Chiedo all'utente di inserire un numero qualsiasi e dichiaro la variabile i.
+/*let N = Number(prompt('Inserisci un numero qualsiasi'));
 i = 0;
 //Adesso creo una condizione do-while per creare numeri dallo 0 fino al numero deciso dall'utente.
 do {
     console.log(i)
     i++;
-} while(i <= N)
+} while(i <= N)*/
 
 //5. Stampa la tabellina del 5.
+
+//Imposto i numeri per la tabellina del 5.
+let i = 1;
+
+//Imposto la condizione do-while per inizializzare la tabellina del 5.
+do {
+    console.log(`5 x ${i} = ${5 * i}`);
+    i++;
+} while(i <= 10)
+
+//Inserisco i dati e inizializzo la condizione.
 
 //6. Chiedi all'utente una parola e un numero N. Stampa quella parola N volte.
 
