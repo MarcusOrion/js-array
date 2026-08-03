@@ -34,17 +34,24 @@ do {
 //5. Stampa la tabellina del 5.
 
 //Imposto i numeri per la tabellina del 5.
-let i = 1;
+/*let i = 1;
 
 //Imposto la condizione do-while per inizializzare la tabellina del 5.
 do {
     console.log(`5 x ${i} = ${5 * i}`);
     i++;
-} while(i <= 10)
-
-//Inserisco i dati e inizializzo la condizione.
+} while(i <= 10)*/
 
 //6. Chiedi all'utente una parola e un numero N. Stampa quella parola N volte.
+
+//Chiedo all'utente di inserire la parola e il numero.
+let parola = prompt("Inserisci una parola:");
+let numero = Number(prompt("Quante volte vuoi stamparla?"));
+
+//Adesso imposto la condizione per poter ripetere quella parola un numero N di volte.
+for (i = 0; i <= numero; i++) {
+    console.log(parola);
+}
 
 //7. Chiedi un numero N all'utente. Calcola la somma di tutti i numeri da 1 a N e stampa il risultato.
 
