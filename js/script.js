@@ -4,8 +4,30 @@
 }*/
 
 //2. Stampa i numeri da 1 a 10 usando un ciclo while.
-numero = 1;
+/*numero = 1;
 while (numero <= 10) {
     console.log(numero);
     numero++;
+}*/
+
+//3. Chiedi un numero N all'utente. Stampa i numeri da 0 a N usando un ciclo for.
+
+//Chiedo all'utente di inserire un numero qualsiasi.
+let N = (prompt('Inserisci un numero'));
+for(i = 0; i <= N; i++) {
+    console.log(i)
 }
+
+//4. Chiedi un numero N all'utente. Stampa i numeri da 0 a N usando un ciclo while.
+
+//5. Stampa la tabellina del 5.
+
+//6. Chiedi all'utente una parola e un numero N. Stampa quella parola N volte.
+
+//7. Chiedi un numero N all'utente. Calcola la somma di tutti i numeri da 1 a N e stampa il risultato.
+
+//8. Chiedi all'utente di inserire il prezzo di un prodotto. Continua a chiedere prezzi e sommarli al totale finchÃ© l'utente non inserisce "0" per terminare. Stampa il totale della spesa.
+
+//9. L'utente ha 3 tentativi per indovinare la password. Stampa "Benvenuto" se riesce nei tentativi consentiti, altrimenti "Bloccato"
+
+//10. Il computer pensa a un numero tra 1 e 100. L'utente indovina. Dopo ogni tentativo sbagliato, il computer dice "Troppo alto" o "Troppo basso" per aiutare l'utente.`
