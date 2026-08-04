@@ -84,7 +84,7 @@ console.log("Il totale della spesa è: " + totale);*/
 
                                                                                                //ARRAY
 //1. Crea un array vuoto. Chiedi per 6 volte all’utente di inserire un numero, se è dispari inseriscilo nell’array.
-let numeriDispari = []
+/*let numeriDispari = []
 
 for (let i = 0; i < 6; i++) {
     let numero = parseInt(prompt("Inserisci un numero:"));
@@ -94,9 +94,18 @@ for (let i = 0; i < 6; i++) {
     }
 }
 
-console.log(numeriDispari);
+console.log(numeriDispari);*/
 
 //2. Dato l'array di numeri [10, 21, 6, 73, 9, 14, 44], crea un array con soli numeri pari
+let numeriEsercizio = [10, 21, 6, 73, 9, 14, 44];
+let numeriPari = [];
+
+for(let i = 0; i < numeriEsercizio.length; i++) {
+if(numeriEsercizio[i] % 2 === 0) {
+    numeriPari.push(numeriEsercizio[i])
+}
+}
+console.log(numeriPari);
 
 //3. Dato un array di temperature settimanali [19, 21, 18, 23, 25, 22, 20], trova il valore massimo e trova il valore minino
 
