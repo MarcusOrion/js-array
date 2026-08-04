@@ -1,3 +1,4 @@
+                                                                                        //CICLI WHILE\DO-WHILE
 //1. Stampa i numeri da 1 a 10 usando un ciclo for.
 /*for(numero = 1; numero <= 10; numero++) {
     console.log(numero)
@@ -65,7 +66,7 @@ for (let i = 1; i <= numero; i++) {
 console.log(somma);*/
 
 //8. Chiedi all'utente di inserire il prezzo di un prodotto. Continua a chiedere prezzi e sommarli al totale finchè l'utente non inserisce "0" per terminare. Stampa il totale della spesa.
-let totale = 0;
+/*let totale = 0;
 let prezzo = console.log(Number(prompt('Inserisci il prezzo del prodotto (premi 0 per terminare')));
 
 do {
@@ -75,8 +76,37 @@ do {
         totale += prezzo;
     }
 } while (prezzo !== 0);
-console.log("Il totale della spesa è: " + totale);
+console.log("Il totale della spesa è: " + totale);*/
 
 //9. L'utente ha 3 tentativi per indovinare la password. Stampa "Benvenuto" se riesce nei tentativi consentiti, altrimenti "Bloccato"
 
-//10. Il computer pensa a un numero tra 1 e 100. L'utente indovina. Dopo ogni tentativo sbagliato, il computer dice "Troppo alto" o "Troppo basso" per aiutare l'utente.`
+//10. Il computer pensa a un numero tra 1 e 100. L'utente indovina. Dopo ogni tentativo sbagliato, il computer dice "Troppo alto" o "Troppo basso" per aiutare l'utente.
+
+                                                                                               //ARRAY
+//1. Crea un array vuoto. Chiedi per 6 volte all’utente di inserire un numero, se è dispari inseriscilo nell’array.
+let numeriDispari = []
+
+for (let i = 0; i < 6; i++) {
+    let numero = parseInt(prompt("Inserisci un numero:"));
+
+    if (numero % 2 !== 0) {
+        numeriDispari.push(numero);
+    }
+}
+
+console.log(numeriDispari);
+
+//2. Dato l'array di numeri [10, 21, 6, 73, 9, 14, 44], crea un array con soli numeri pari
+
+//3. Dato un array di temperature settimanali [19, 21, 18, 23, 25, 22, 20], trova il valore massimo e trova il valore minino
+
+//4. Dato l'array di voti [6, 8, 4, 9, 5, 7, 10], calcolare la media dei voti.
+
+//5. Dato l'array ['Marco', 'Anna', 'Luca', 'Giulia', 'Tommaso'], crea un nuovo array con solo i nomi che hanno più di 4 lettere
+
+//6. Chiedi all'utente 5 numeri e salvali in un array. Alla fine calcola e stampa la somma di tutti i numeri inseriti.
+
+//7. Genera 10 numeri random e salvali in un array. I numeri nell'array devono essere univoci (non ci devono essere ripetizioni dello stesso numero all'interno dell'array)
+
+//8. Da un estratto conto bancario (array), estrai solo le ultime 3 transazioni effettuate.
+                                                                                
