@@ -45,15 +45,25 @@ do {
 //6. Chiedi all'utente una parola e un numero N. Stampa quella parola N volte.
 
 //Chiedo all'utente di inserire la parola e il numero.
-let parola = prompt("Inserisci una parola:");
+/*let parola = prompt("Inserisci una parola:");
 let numero = Number(prompt("Quante volte vuoi stamparla?"));
 
 //Adesso imposto la condizione per poter ripetere quella parola un numero N di volte.
 for (i = 0; i <= numero; i++) {
     console.log(parola);
-}
+}*/
 
 //7. Chiedi un numero N all'utente. Calcola la somma di tutti i numeri da 1 a N e stampa il risultato.
+
+//Chiedo il numero all'utente tramite prompt.
+const numero = Number(prompt('Inserisci un numero'));
+let somma = 0;
+//Adesso inizializzo il ciclo per poter sommare i numeri da 1 a N, poi stampo il risultato.
+for (let i = 1; i <= numero; i++) {
+    somma += i;
+}
+
+console.log(somma);
 
 //8. Chiedi all'utente di inserire il prezzo di un prodotto. Continua a chiedere prezzi e sommarli al totale finchÃ© l'utente non inserisce "0" per terminare. Stampa il totale della spesa.
 
