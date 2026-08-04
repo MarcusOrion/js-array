@@ -97,7 +97,7 @@ for (let i = 0; i < 6; i++) {
 console.log(numeriDispari);*/
 
 //2. Dato l'array di numeri [10, 21, 6, 73, 9, 14, 44], crea un array con soli numeri pari
-let numeriEsercizio = [10, 21, 6, 73, 9, 14, 44];
+/*let numeriEsercizio = [10, 21, 6, 73, 9, 14, 44];
 let numeriPari = [];
 
 for(let i = 0; i < numeriEsercizio.length; i++) {
@@ -105,10 +105,25 @@ if(numeriEsercizio[i] % 2 === 0) {
     numeriPari.push(numeriEsercizio[i])
 }
 }
-console.log(numeriPari);
+console.log(numeriPari);*/
 
 //3. Dato un array di temperature settimanali [19, 21, 18, 23, 25, 22, 20], trova il valore massimo e trova il valore minino
+let temperature = [19, 21, 18, 23, 25, 22, 20];
+let numeroMassimo = temperature[0];
+let numeroMinimo = temperature[0];
 
+for (let i = 0; i < temperature.length; i++) {
+    
+    if(temperature[i] > numeroMassimo) {
+        numeroMassimo = temperature[i]
+    }
+
+    if (temperature[i] < numeroMinimo) {
+        numeroMinimo = temperature[i];
+    }
+}
+console.log("Temperatura massima:", numeroMassimo);
+console.log("Temperatura minima:", numeroMinimo);
 //4. Dato l'array di voti [6, 8, 4, 9, 5, 7, 10], calcolare la media dei voti.
 
 //5. Dato l'array ['Marco', 'Anna', 'Luca', 'Giulia', 'Tommaso'], crea un nuovo array con solo i nomi che hanno più di 4 lettere
